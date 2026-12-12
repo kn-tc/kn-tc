@@ -1,11 +1,16 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e293b&height=200&section=header&text=Hi%2C%20I'm%20Võ%20Lê%20Khôi%20Nguyên&fontSize=42&fontColor=38bdf8&animation=fadeIn" width="100%"/>
-</div>
 
-<p align="center">
-  <strong>Data Science Student & Aspiring Data Engineer / Applied Scientist</strong><br/>
-  <em>Turning raw signals into actionable intelligence through mathematics, algorithms, and clean code.</em>
+<!-- Header Typing Animation -->
+<a href="https://github.com/kn-tc">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=720&height=90&lines=Hi%2C+I'm+Khoi+Nguyen+(%40kn-tc);Data+Science+%26+AI+%40+HCMUS" alt="Typing SVG" />
+</a>
+
+<p>
+  <code>Data Science</code> • <code>Machine Learning</code> • <code>Desktop & Web Apps</code> • <code>Algorithmic Problem Solving</code>
 </p>
+
+
+</div>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/v%C3%B5-l%C3%AA-kh%C3%B4i-nguy%C3%AAn-057b60455/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
